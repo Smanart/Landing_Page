@@ -111,14 +111,17 @@ nav a:hover {
 }
 
 .intro-text h1 {
-    font-family: 'Poppins', sans-serif;
-    font-size: 48px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 52px;
     font-weight: 800;
     margin: 5px 0;
+    letter-spacing: 2px
 }
 
 .intro-text h1 span {
+    font-family: 'Playfair Display', serif;
     color: #00d9ff;
+    font-style: italic;
 }
 
 .intro-text h3 {
